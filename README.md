@@ -136,18 +136,18 @@ The project covers the following SQL concepts:
 
 7. Key Business Questions Answered
 
- How many total bookings are generated?
- How much revenue is generated from pest control?
- What service type brings in the most revenue?
- Which partners have ratings above 4.5?
- Which partners have cancelled more than five bookings?
- Which partners have booked more than 20 times?
- Which customers have booked more than three times?
- Which partners have an average booking value of over ₹1,000?
- What cities have a customer count greater than 20?
- Which service variants generate a higher revenue from bookings?
- What is the average booking value?
- For which partner tiers is the number of cancellations highest?
+1. How many total bookings are generated?
+2. How much revenue is generated from pest control?
+3.What service type brings in the most revenue?
+4.Which partners have ratings above 4.5?
+5.Which partners have cancelled more than five bookings?
+6.Which partners have booked more than 20 times?
+7.Which customers have booked more than three times?
+8.Which partners have an average booking value of over ₹1,000?
+9.What cities have a customer count greater than 20?
+10.Which service variants generate a higher revenue from bookings?
+11.What is the average booking value?
+12.For which partner tiers is the number of cancellations highest?
 
 ---
 
